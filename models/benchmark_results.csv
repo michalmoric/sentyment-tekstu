@@ -1,0 +1,7 @@
+Model,Accuracy
+CNN_Conv1D,0.8895
+FeedForward_MLP,0.8892
+Bidirectional_LSTM,0.8878
+Minimal_Baseline,0.8833
+Bidirectional_GRU,0.8791
+Vanilla_RNN_Baseline,0.5077
